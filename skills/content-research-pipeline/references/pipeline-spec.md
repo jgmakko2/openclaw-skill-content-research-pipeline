@@ -20,6 +20,13 @@ Theme is a one-sentence scope constraint.
 - Capture: URL + snippet + your note.
 - Prefer 5–15 high-signal links over 50 weak ones.
 
+### C) Reddit (read-only)
+
+- Collect via public endpoints (no auth). Prefer using a dedicated read-only tool/skill.
+- Capture: subreddit, title, score, created time, permalink.
+- For 1–3 promising posts, also capture a small comment context bundle.
+- Be polite: small limits first; avoid hammering.
+
 ## Summarization rules
 
 For each source, produce:

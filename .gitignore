@@ -2,6 +2,22 @@
 .env
 *.env
 openclaw.*.token
+*.token
+
+# OpenClaw agent workspace (do not publish)
+memory/
+research/
+reports/
+mikoto-lab-note/
+AGENTS.md
+BOOT.md
+BOOTSTRAP.md
+HEARTBEAT.md
+IDENTITY.md
+MEMORY.md
+SOUL.md
+TOOLS.md
+USER.md
 
 # python
 __pycache__/
