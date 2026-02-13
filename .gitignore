@@ -1,0 +1,16 @@
+# secrets
+.env
+*.env
+openclaw.*.token
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# mac/linux
+.DS_Store
+
+# editor
+.vscode/
+.idea/
