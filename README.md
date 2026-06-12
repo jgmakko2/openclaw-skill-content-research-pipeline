@@ -10,6 +10,9 @@ This skill defines an end-to-end workflow to:
 4. Generate SNS post drafts and blog outlines
 5. Store artifacts as Markdown files in this GitHub repo
 
+It can also ingest approved X/Twitter evidence exports when the topic depends on
+public posts, replies, account context, or audience signals.
+
 ## Repository layout
 
 - `skills/content-research-pipeline/` — the skill package
