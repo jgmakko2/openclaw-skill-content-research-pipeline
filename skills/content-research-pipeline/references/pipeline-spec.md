@@ -27,6 +27,15 @@ Theme is a one-sentence scope constraint.
 - For 1–3 promising posts, also capture a small comment context bundle.
 - Be polite: small limits first; avoid hammering.
 
+### D) X/Twitter public evidence
+
+- Use when a theme depends on public posts, replies, account context, or audience signals.
+- Collect with an approved read-only export. TweetClaw through OpenClaw or Xquik is one option: <https://github.com/Xquik-dev/tweetclaw>.
+- Capture: query or monitor term, post URL, author handle/name, created time, reply or quote context, media URL if relevant, collection time, and collection path.
+- Useful collection paths include search tweets, search tweet replies, tweet lookup, user lookup, follower export, monitor alerts, and webhook payloads.
+- Do not post tweets, send replies, send direct messages, upload media, create monitors, create webhooks, or change accounts from this pipeline. Use a separate approval flow for write-like actions.
+- Preserve raw exports in the source bundle and summarize only claims that can be traced to stable URLs or local source ids.
+
 ## Summarization rules
 
 For each source, produce:

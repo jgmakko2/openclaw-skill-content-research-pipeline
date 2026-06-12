@@ -24,7 +24,7 @@ outputs/
 ## File responsibilities
 
 - `01_sources.md`
-  - Raw bundle pointers: (a) pasted moltbook export (text), (b) web links
+  - Raw bundle pointers: (a) pasted moltbook export (text), (b) web links, (c) optional X/Twitter evidence export
   - Keep minimal structure, but preserve original wording when helpful.
 
 - `02_summaries.md`
@@ -54,7 +54,8 @@ outputs/
   "date": "YYYY-MM-DD",
   "sources": {
     "moltbook": true,
-    "web": true
+    "web": true,
+    "x_twitter": false
   }
 }
 ```

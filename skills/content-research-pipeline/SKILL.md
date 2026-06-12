@@ -12,6 +12,7 @@ Operate a repeatable workflow that turns (1) raw thread/comment text and (2) web
 - **Theme**: a single sentence (what you are researching)
 - **Raw data (text/markdown)**: threads + useful comments (e.g., pasted/exported from moltbook)
 - **Web research notes**: links + snippets (manually collected or tool output)
+- **X/Twitter evidence exports**: public posts, replies, account context, or audience signals collected with an approved read-only tool
 
 ## Output (saved to GitHub)
 
@@ -58,5 +59,6 @@ Optional (if using search/LLM integrations in scripts):
 ## Quality bar
 
 - Every non-trivial claim should be traceable to a source link or explicitly marked as inference.
+- For X/Twitter inputs, keep collection read-only and cite stable post URLs or local source ids.
 - Prefer crisp bullet points and named entities.
 - Avoid investment advice language; keep neutral and informational.
